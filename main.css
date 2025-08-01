@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    padding: 20px;
+    background-image: linear-gradient(to right, #4CAF50, #2ee);
+}
+header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header .container ul{
+    list-style: none;
+}
+header .container ul li{
+    float: left;
+}
+header .container ul li a{
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 16px;
+    display: block;
+    transition: all .5s ease;
+}
+header .container ul li a:hover{
+    background-color: tomato;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+}
+h1, h2, h3{
+    font-family: 'Bungee', sans-serif;
+    color: tomato;
+    text-shadow: 1px 2px 3px #111;
+}
+section#about-section .container{
+    padding: 40px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+section#about-section .container ul li img{
+    width: 150px;
+    padding: 14px;
+}
+section#about-section .container ul{
+    list-style: none;
+}
+section#about-section .container ul li{
+    display: inline-block;
+}
+section#about-section h2, section#about-section p{
+    margin-left: 20px;
+}
+section#contact-section .container{
+    padding: 40px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+input, textarea{
+    display: block;
+    width: 500px;
+    margin: 20px 0;
+}
+textarea{
+    height: 200px;
+    resize: none;
+}
+button{
+    background-color: tomato;
+    width: 150px;
+    border: none;
+    color: #fff;
+    padding: 8px;
+}
+button:hover{
+    background-color: red;
+    cursor: pointer;
+}
+footer img{
+    width: 50px;
+}
+footer .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+footer{
+    padding: 40px;
+    background-color: tomato;
+    color: #fff;
+}
+footer ul{
+    list-style: none;
+}
+footer ul li{
+    display: inline-block;
+    padding: 14px;
+}
